@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T05:58:37.631016",
+  "updated": "2026-11-29T05:11:54.451446",
   "region": "kanagawa",
-  "count": 29,
+  "count": 28,
   "events": [
     {
       "title": "第11回鶴見ウチナー祭",
@@ -529,24 +529,6 @@
       "id": 25
     },
     {
-      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "神奈川県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 26
-    },
-    {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
       "date": "2026-12-05",
       "endDate": "2027-02-28",
@@ -562,7 +544,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 27
+      "id": 26
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -580,7 +562,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 28
+      "id": 27
     },
     {
       "title": "WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマーシブ・エクスペリエンス）",
@@ -598,7 +580,7 @@
       ],
       "area": "other",
       "desc": "『はらぺこあおむし』をはじめとする、絵本作家エリック・カールの作品世界を体感できる没入型イベント「WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマ",
-      "id": 29
+      "id": 28
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T05:59:43.589037",
+  "updated": "2026-11-29T05:13:20.237722",
   "region": "chiba",
-  "count": 17,
+  "count": 16,
   "events": [
     {
       "title": "BOTANICA DÍA DE LOS MUERTOS（ディア・デ・ロス・ムエルトス）",
@@ -193,6 +193,111 @@
       "id": 9
     },
     {
+      "title": "BOTANICA Cafe and Restaurant クリスマスメニュー",
+      "date": "2026-11-21",
+      "endDate": "2026-12-25",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/botanica-christmas-menu-inage-2026/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
+      "title": "BAJA COAST JAM 2026",
+      "date": "2026-11-28",
+      "endDate": "2026-11-29",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/baja-coast-jam-2026-inage/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "INAWAN Christmas",
+      "date": "2026-12-12",
+      "endDate": "2026-12-13",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/inawan-christmas-inage-2026/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "BOTANICA LOVE CHRISTMAS",
+      "date": "2026-12-19",
+      "endDate": "2026-12-20",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/botanica-love-christmas-inage-2026/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "2026稲毛海浜公園ウインターマラソン",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/inage-seaside-park-winter-marathon-2026/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "nature"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
       "title": "冬のさつまいも博2027",
       "date": "2027-02-09",
       "endDate": "2027-02-14",
@@ -211,115 +316,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 10
-    },
-    {
-      "title": "〈料亭風の味〉1か月でできる西京風白味噌教室",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/598539",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "こども夢の商店街@フルルガーデン八千代",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/607324",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "０歳からの『うたってあそぼ！おはなしコンサート』クリスマス　＠松戸",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/611217",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "concert"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "【無料】キャップスクリニック幕張BP（小児科）内覧会 11/28",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/613935",
-      "source": "ikoy",
-      "cost": "free",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "うんがいい！朝市＆オランダクリスマス",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/614956",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
       "id": 15
-    },
-    {
-      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-11-28",
-      "endDate": "2026-11-28",
-      "place": "千葉県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
     },
     {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
@@ -338,7 +335,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 17
+      "id": 16
     }
   ]
 }
