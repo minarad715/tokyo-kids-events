@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-29T05:12:37.021181",
+  "updated": "2026-11-30T05:49:20.045544",
   "region": "saitama",
-  "count": 6,
+  "count": 21,
   "events": [
     {
       "title": "エビカニフェス2026",
@@ -128,6 +128,276 @@
       "area": "other",
       "desc": "",
       "id": 6
+    },
+    {
+      "title": "プリンセスレッスン(ラプンツェル風)",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/612343",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 7
+    },
+    {
+      "title": "（個人60分）パーソナル　ダンス　♫ 超入門〜経験者まで♫",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/572829",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
+      "title": "魔入りました！入間市 デビデビ周遊大作戦！",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/587721",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 9
+    },
+    {
+      "title": "長瀞藤岡周辺で「季節の初めてカヌーカヤック体験」秋の彩り紅葉ツ...",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/598689",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
+      "title": "小江戸秋旅 ーさつまいも尽くしのイモーシブ宿泊プランー",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/599328",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "秩父夜街 彩さんぽ 2026秋 ～霧幻に舞う、月華繚乱～",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/599337",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "長瀞紅葉まつり2026",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/603679",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "【紅葉・見ごろ】国営武蔵丘陵森林公園　カエデ類",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/604562",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "nature"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "【紅葉・見ごろ】多福寺",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/608421",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "【吉川美南】コストコ×体感すまいパーク　ゲームチャレンジ",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/608913",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "GROW UP PHOTO｜今の身長を写真に残す撮影会",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614155",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "11/27・30 秋のおりがみ @埼玉おもちゃ美術館",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614511",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "museum"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "可哀想に！ギラギラサーカス団 in VILLAGE VANGU...",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/615936",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
+    },
+    {
+      "title": "赤ちゃん・子ども研究員募集！【立教大学現代心理学部 白井研究室】",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/545986",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 20
+    },
+    {
+      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
+      "date": "2026-11-30",
+      "endDate": "2026-11-30",
+      "place": "埼玉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 21
     }
   ]
 }
