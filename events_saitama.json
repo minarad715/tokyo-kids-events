@@ -1,29 +1,8 @@
 {
-  "updated": "2026-11-30T05:49:20.045544",
+  "updated": "2026-12-01T13:52:05.922373",
   "region": "saitama",
-  "count": 21,
+  "count": 15,
   "events": [
-    {
-      "title": "エビカニフェス2026",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/ebikani-fes-2026/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 1
-    },
     {
       "title": "TSQ presents「MYSTERY GATE」",
       "date": "2027-03-31",
@@ -43,7 +22,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 2
+      "id": 1
     },
     {
       "title": "ある料理人が遺した謎",
@@ -64,49 +43,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 3
-    },
-    {
-      "title": "SAITAMA DANCE BASE",
-      "date": "2026-11-07",
-      "endDate": "2026-11-08",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/saitama-dance-base-2026/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 4
-    },
-    {
-      "title": "2026さいたまるしぇ in さいたまクリテリウム",
-      "date": "2026-11-14",
-      "endDate": "2026-11-15",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/2026-saitama-marche-saitama-criterium/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 5
+      "id": 2
     },
     {
       "title": "さいたまマラソン",
@@ -127,14 +64,68 @@
       ],
       "area": "other",
       "desc": "",
+      "id": 3
+    },
+    {
+      "title": "大宮 ベビー＆キッズ クリスマス撮影会 | データ10",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/615380",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 4
+    },
+    {
+      "title": "赤ちゃん・子ども研究員募集！【立教大学現代心理学部 白井研究室】",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/545986",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 5
+    },
+    {
+      "title": "【東浦和】参加無料☆　11/28～12/25　ミニツリーづくり★",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614841",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
       "id": 6
     },
     {
-      "title": "プリンセスレッスン(ラプンツェル風)",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "小江戸蔵里ライトアップ2026 「KURA PLANET」",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/612343",
+      "url": "https://iko-yo.net/events/614913",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -148,11 +139,11 @@
       "id": 7
     },
     {
-      "title": "（個人60分）パーソナル　ダンス　♫ 超入門〜経験者まで♫",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "あさか冬のあかりテラス 2026",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/572829",
+      "url": "https://iko-yo.net/events/615911",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -166,11 +157,11 @@
       "id": 8
     },
     {
-      "title": "魔入りました！入間市 デビデビ周遊大作戦！",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "キッズマネーセミナー",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/587721",
+      "url": "https://iko-yo.net/events/616119",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -184,29 +175,29 @@
       "id": 9
     },
     {
-      "title": "長瀞藤岡周辺で「季節の初めてカヌーカヤック体験」秋の彩り紅葉ツ...",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "冬のライトアップ2026-2027",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/598689",
+      "url": "https://iko-yo.net/events/616786",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "workshop"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 10
     },
     {
-      "title": "小江戸秋旅 ーさつまいも尽くしのイモーシブ宿泊プランー",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "古代蓮の里イルミネーション2026",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/599328",
+      "url": "https://iko-yo.net/events/614648",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -220,11 +211,11 @@
       "id": 11
     },
     {
-      "title": "秩父夜街 彩さんぽ 2026秋 ～霧幻に舞う、月華繚乱～",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "特別企画展「辻村寿三郎～人形曼陀羅　REVIVAL～」",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/599337",
+      "url": "https://iko-yo.net/events/598321",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -238,11 +229,11 @@
       "id": 12
     },
     {
-      "title": "長瀞紅葉まつり2026",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "童絵作家 池原昭治展 昔ばなしと旅するスケッチブック",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/603679",
+      "url": "https://iko-yo.net/events/609913",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -256,135 +247,27 @@
       "id": 13
     },
     {
-      "title": "【紅葉・見ごろ】国営武蔵丘陵森林公園　カエデ類",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "湯ったり日帰り埼玉スタンプラリー",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/604562",
+      "url": "https://iko-yo.net/events/614291",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "nature"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 14
     },
     {
-      "title": "【紅葉・見ごろ】多福寺",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/608421",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "【吉川美南】コストコ×体感すまいパーク　ゲームチャレンジ",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/608913",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "GROW UP PHOTO｜今の身長を写真に残す撮影会",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/614155",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "11/27・30 秋のおりがみ @埼玉おもちゃ美術館",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/614511",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "museum"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
-    },
-    {
-      "title": "可哀想に！ギラギラサーカス団 in VILLAGE VANGU...",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/615936",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 19
-    },
-    {
-      "title": "赤ちゃん・子ども研究員募集！【立教大学現代心理学部 白井研究室】",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/545986",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 20
-    },
-    {
       "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "埼玉県",
       "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
       "source": "ikoy",
@@ -397,7 +280,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 21
+      "id": 15
     }
   ]
 }

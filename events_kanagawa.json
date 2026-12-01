@@ -1,155 +1,8 @@
 {
-  "updated": "2026-11-30T05:48:57.230537",
+  "updated": "2026-12-01T13:51:45.178530",
   "region": "kanagawa",
-  "count": 36,
+  "count": 23,
   "events": [
-    {
-      "title": "第11回鶴見ウチナー祭",
-      "date": "2026-11-01",
-      "endDate": "2026-11-01",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/tsurumi-uchina-festival-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 1
-    },
-    {
-      "title": "第51回南区文化祭",
-      "date": "2026-11-01",
-      "endDate": "2026-11-01",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/minami-ku-bunkasai-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 2
-    },
-    {
-      "title": "全国ふるさとフェア2026",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/zenkoku-furusato-fair-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 3
-    },
-    {
-      "title": "第4回こうなんひまわり文化祭",
-      "date": "2026-11-04",
-      "endDate": "2026-11-04",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/konan-himawari-bunkasai-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 4
-    },
-    {
-      "title": "秋パラ！",
-      "date": "2026-11-13",
-      "endDate": "2026-11-13",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/akipara-hakkeijima-seaparadise-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 5
-    },
-    {
-      "title": "仮面ライダーカブトワールド 20th CAST OFF",
-      "date": "2026-11-23",
-      "endDate": "2026-11-23",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/kamen-rider-kabuto-world-20th-cast-off-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 6
-    },
-    {
-      "title": "緊急指令！ウルトラマルチバース 地球防衛大作戦 in 横浜赤レンガ倉庫",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/ultra-multiverse-yokohama-akarenga-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 7
-    },
     {
       "title": "第38回金沢区民文化祭",
       "date": "2026-12-06",
@@ -169,242 +22,11 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 8
-    },
-    {
-      "title": "栄区制40周年記念 第27回栄区民まつり",
-      "date": "2026-11-01",
-      "endDate": "2026-11-01",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/sakae-kumin-matsuri-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 9
-    },
-    {
-      "title": "第51回西区民まつり",
-      "date": "2026-11-01",
-      "endDate": "2026-11-01",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/nishi-kumin-matsuri-2026-yokohama/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 10
-    },
-    {
-      "title": "第15回 泉区民ふれあいまつり",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/izumi-kumin-fureai-matsuri-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "第32回都筑区民まつり",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/tsuzuki-kumin-matsuri-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "第50回戸塚ふれあい区民まつり",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/totsuka-fureai-kumin-matsuri-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "青葉区民まつり2026",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/aoba-kumin-matsuri-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "スィートジャーニー 栗",
-      "date": "2026-11-05",
-      "endDate": "2026-11-05",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/sweet-journey-chestnut-yokohama-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "LOCAL GREEN FESTIVAL'26",
-      "date": "2026-11-07",
-      "endDate": "2026-11-08",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/2026-local-green-festival/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "横浜ナイトフラワーズ2026",
-      "date": "2026-11-14",
-      "endDate": "2026-11-14",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/yokohama-night-flowers-2026-2/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "ハンバーガーフェス2026",
-      "date": "2026-11-14",
-      "endDate": "2026-11-15",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/hamburger-fes-2026-yokohama/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
-    },
-    {
-      "title": "横浜市場まつり2026",
-      "date": "2026-11-15",
-      "endDate": "2026-11-15",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/yokohama-market-festival-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 19
+      "id": 1
     },
     {
       "title": "Christmas Market in 横浜赤レンガ倉庫",
-      "date": "2026-11-20",
+      "date": "2026-12-25",
       "endDate": "2026-12-25",
       "place": "神奈川県",
       "url": "https://www.yokohamaevent.info/christmas-market-yokohama-akarenga-2026/",
@@ -421,32 +43,11 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 20
-    },
-    {
-      "title": "2026 ふるさと港北ふれあいまつり",
-      "date": "2026-11-23",
-      "endDate": "2026-11-23",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/furusato-kohoku-fureai-matsuri-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 21
+      "id": 2
     },
     {
       "title": "ベルサイユのばら Sweets Collection",
-      "date": "2026-11-27",
+      "date": "2027-02-04",
       "endDate": "2027-02-04",
       "place": "神奈川県",
       "url": "https://www.yokohamaevent.info/versailles-rose-sweets-collection-yokohama-2026/",
@@ -463,11 +64,11 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 22
+      "id": 3
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫『Ice Coming Together』",
-      "date": "2026-11-28",
+      "date": "2027-02-14",
       "endDate": "2027-02-14",
       "place": "神奈川県",
       "url": "https://www.yokohamaevent.info/art-rink-yokohama-red-brick-warehouse-2026-2027/",
@@ -484,7 +85,28 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 23
+      "id": 4
+    },
+    {
+      "title": "横浜ナイトフラワーズ2026",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "place": "神奈川県",
+      "url": "https://www.yokohamaevent.info/yokohama-night-flowers-2026-2/",
+      "source": "yokohama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 5
     },
     {
       "title": "GREEN×EXPO 2027（２０２７年国際園芸博覧会）",
@@ -505,7 +127,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 24
+      "id": 6
     },
     {
       "title": "GREENROOM FESTIVAL’27",
@@ -526,14 +148,33 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 25
+      "id": 7
     },
     {
-      "title": "【書道】美文字マスター全３回コース",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "新百合いろどりパーティー（親子コンサート・マルシェ）",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/614480",
+      "url": "https://iko-yo.net/events/607163",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert",
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
+      "title": "【マークイズみなとみらい】12月ボーネルンドあそび場デビュー",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/613195",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -544,14 +185,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 26
+      "id": 9
     },
     {
-      "title": "LAZONA SPARKLE JOURNEY",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "12月「はいはいチャレンジ」キドキドたまプラーザテラス店",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616266",
+      "url": "https://iko-yo.net/events/615838",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -562,14 +203,32 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 27
+      "id": 10
     },
     {
-      "title": "さがみを旅するスタンプラリー2026",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "【12月1日(火)開催】赤ちゃんイベント♪ふゆの音楽会♪",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/595922",
+      "url": "https://iko-yo.net/events/616757",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "【初心者向け】【少人数制】初めてのミシン教室",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/421368",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -580,14 +239,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 28
+      "id": 12
     },
     {
-      "title": "多摩区で城攻め！秋の御城印めぐり",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "【藤沢/秋葉原】2個作成【ウエットティッシュケースデコ＆ロゼット】",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/602749",
+      "url": "https://iko-yo.net/events/528079",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -598,32 +257,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 29
+      "id": 13
     },
     {
-      "title": "【紅葉・見ごろ】県立恩賜箱根公園",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "クリスマス宿泊プラン",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/604819",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "nature"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 30
-    },
-    {
-      "title": "江の島・湘南周遊イベント 青春ブタ野郎はたゆたうクラゲの夢を見ない",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/607981",
+      "url": "https://iko-yo.net/events/599907",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -634,14 +275,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 31
+      "id": 14
     },
     {
-      "title": "０～３歳限定！食日用品支援事業🍼親子すくすくひろば",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "title": "初めてのテーマパークダンス",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/611720",
+      "url": "https://iko-yo.net/events/604629",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -652,12 +293,66 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 32
+      "id": 15
+    },
+    {
+      "title": "さがみ湖やまなみイルミネーション",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/610519",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "湘南の宝石2026",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/611931",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "そうペンとぐるっと！お出かけスタンプラリー",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/614224",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
     },
     {
       "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
+      "date": "2026-12-01",
+      "endDate": "2026-12-01",
       "place": "神奈川県",
       "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
       "source": "ikoy",
@@ -670,7 +365,25 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 33
+      "id": 19
+    },
+    {
+      "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/spot/20261215_lifecronicles/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
+      "id": 20
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -688,7 +401,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 34
+      "id": 21
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -706,7 +419,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 35
+      "id": 22
     },
     {
       "title": "WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマーシブ・エクスペリエンス）",
@@ -724,7 +437,7 @@
       ],
       "area": "other",
       "desc": "『はらぺこあおむし』をはじめとする、絵本作家エリック・カールの作品世界を体感できる没入型イベント「WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマ",
-      "id": 36
+      "id": 23
     }
   ]
 }
