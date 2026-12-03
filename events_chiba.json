@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T19:49:35.522246",
+  "updated": "2026-12-03T23:23:23.298495",
   "region": "chiba",
-  "count": 8,
+  "count": 11,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -151,6 +151,60 @@
       "id": 7
     },
     {
+      "title": "【2026年7月～12月】ジュニアガン・ベーシック",
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/584280",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
+      "title": "インターナショナルジュニアカレッジ",
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/587586",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 9
+    },
+    {
+      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
+      "date": "2026-12-03",
+      "endDate": "2026-12-03",
+      "place": "千葉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
       "date": "2026-11-24",
       "endDate": "2026-12-25",
@@ -167,7 +221,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 8
+      "id": 11
     }
   ]
 }
