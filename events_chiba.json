@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T05:46:19.460720",
+  "updated": "2026-12-06T05:30:48.198103",
   "region": "chiba",
-  "count": 14,
+  "count": 8,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -151,114 +151,6 @@
       "id": 7
     },
     {
-      "title": "第3回スポーツメイトラン市川江戸川ハーフマラソン",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/607775",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "sport"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 8
-    },
-    {
-      "title": "タマホーム千葉フリーマーケット",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/612637",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 9
-    },
-    {
-      "title": "【船橋】　参加無料☆12/5　クリスマスリース作り",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/613016",
-      "source": "ikoy",
-      "cost": "free",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 10
-    },
-    {
-      "title": "12／5（土）幕張の浜ビーチクリーン（参加無料）",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/613382",
-      "source": "ikoy",
-      "cost": "free",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "稲毛/ハンドメイドマルシェ/にじいろFan!Fun!Market",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/613385",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "千葉県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
       "date": "2026-11-24",
       "endDate": "2026-12-25",
@@ -275,7 +167,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 14
+      "id": 8
     }
   ]
 }

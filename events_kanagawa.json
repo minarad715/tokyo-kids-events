@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T05:44:56.728060",
+  "updated": "2026-12-06T05:29:21.332694",
   "region": "kanagawa",
-  "count": 21,
+  "count": 13,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -172,12 +172,12 @@
       "id": 8
     },
     {
-      "title": "～学校訪問授業番外編～ おださがっこう Vol.3",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
+      "title": "アートリンク in 横浜赤レンガ倉庫",
+      "date": "2026-11-28",
+      "endDate": "2027-02-14",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/599664",
-      "source": "ikoy",
+      "url": "https://www.kids-event.jp/event/20261128_yokohama_artrink/",
+      "source": "kids",
       "cost": "paid",
       "ages": [
         "family"
@@ -186,152 +186,8 @@
         "festival"
       ],
       "area": "other",
-      "desc": "",
+      "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
       "id": 9
-    },
-    {
-      "title": "チャリティー手話ライブ「D'LIVE vol.21」",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/605081",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 10
-    },
-    {
-      "title": "カナガワ　リ・古典プロジェクト　in 大和",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/606621",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "KANAGAWA JAM 2026 -FUN SKATING-",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/607486",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "親子じゃがいも掘り体験",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/610738",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "ドイツの伝統菓子シュトレン＆デニッシュ生地のクリスマスパン教室",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/611915",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "C × JAZZ Vol.2  壷阪健登 × ジョージ・ガーシ...",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/614078",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "【横浜】初心者さん歓迎！ カードに彩る、華やかなクリスマス刺繍🪡🎄",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615153",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-12-05",
-      "endDate": "2026-12-05",
-      "place": "神奈川県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
     },
     {
       "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
@@ -349,7 +205,7 @@
       ],
       "area": "other",
       "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
-      "id": 18
+      "id": 10
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -367,7 +223,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 19
+      "id": 11
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -385,7 +241,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 20
+      "id": 12
     },
     {
       "title": "WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマーシブ・エクスペリエンス）",
@@ -403,7 +259,7 @@
       ],
       "area": "other",
       "desc": "『はらぺこあおむし』をはじめとする、絵本作家エリック・カールの作品世界を体感できる没入型イベント「WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマ",
-      "id": 21
+      "id": 13
     }
   ]
 }
