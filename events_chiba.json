@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T09:33:33.614569",
+  "updated": "2026-12-09T09:12:30.894907",
   "region": "chiba",
-  "count": 8,
+  "count": 17,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -151,6 +151,168 @@
       "id": 7
     },
     {
+      "title": "0歳からのコンサート／音育ランド 千葉みなと",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/612530",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
+      "title": "【幕張新都心】ディズニー英語システム　わくわく英語PARK♪",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/617733",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 9
+    },
+    {
+      "title": "店内謎解きミステリーゲーム カインズの宝探し",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/619093",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
+      "title": "キューバンサルサレッスン【水曜・本八幡】",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/619422",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "【紅葉・見ごろ】佐倉城址公園",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614401",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "nature"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "【紅葉・見ごろ】旧堀田邸",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614402",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "HOJO BEACH MARKET",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/578726",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "【2026年7月～12月】ジュニアガン・アドバンス",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/584274",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "place": "千葉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
       "date": "2026-11-24",
       "endDate": "2026-12-25",
@@ -167,7 +329,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 8
+      "id": 17
     }
   ]
 }
