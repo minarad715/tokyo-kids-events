@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T09:11:25.790099",
+  "updated": "2026-12-10T12:38:23.389482",
   "region": "kanagawa",
-  "count": 23,
+  "count": 26,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -172,29 +172,11 @@
       "id": 8
     },
     {
-      "title": "お話と音楽でたのしむ 「くるみわり人形」 ミニクリスマスコンサート",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "12月「１歳のお誕生日会」キドキドたまプラーザテラス店",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/603273",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "concert"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 9
-    },
-    {
-      "title": "【12/9(水)】【武蔵新城】手形足形アート",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615216",
+      "url": "https://iko-yo.net/events/615844",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -205,16 +187,34 @@
       ],
       "area": "other",
       "desc": "",
+      "id": 9
+    },
+    {
+      "title": "【12月10日(木)開催】赤ちゃんイベント♪パラシュートであそぼう",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/616756",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
       "id": 10
     },
     {
-      "title": "12月「ボールあそび」キドキドたまプラーザテラス店",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "ちきゅうのにわdeはいはいレース🎄無料であそべる特典🎁",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615853",
+      "url": "https://iko-yo.net/events/611713",
       "source": "ikoy",
-      "cost": "paid",
+      "cost": "free",
       "ages": [
         "family"
       ],
@@ -226,65 +226,65 @@
       "id": 11
     },
     {
-      "title": "ロボットプログラミング体験",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "【マークイズみなとみらい】12月開催　1歳のお誕生日会",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/603408",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "0歳からのコンサート／音育ランド　みなとみらい",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/612531",
+      "url": "https://iko-yo.net/events/613191",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "baby"
       ],
       "cats": [
-        "concert"
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "病院出張型子ども食堂",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/614200",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 13
     },
     {
-      "title": "AI体験あり🤖小学生向けマインクラフト探求イベント【武蔵小杉】",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "☆少人数制のレッスン☆ ゆっくり丁寧な指導！JAZZ FUNK♪",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617511",
+      "url": "https://iko-yo.net/events/518159",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
-        "elementary"
+        "family"
       ],
       "cats": [
-        "workshop"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 14
     },
     {
-      "title": "YOKOHAMA TAKASHIMAYA CHRISTMAS FES",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "【藤沢/秋葉原】2個作成【ウエットティッシュケースデコ＆ロゼット】",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617696",
+      "url": "https://iko-yo.net/events/528079",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -298,11 +298,11 @@
       "id": 15
     },
     {
-      "title": "ヒグチユウコ×Takashimaya 重ね捺しスタンプラリー",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "かわいい布でヘアーバンドをつくりましょう♪",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/619372",
+      "url": "https://iko-yo.net/events/616935",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -316,11 +316,11 @@
       "id": 16
     },
     {
-      "title": "【藤沢/秋葉原】2個作成【ウエットティッシュケースデコ＆ロゼット】",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "title": "日吉/綱島で踊る♪初心者のためのベリーダンス 🔰",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/528079",
+      "url": "https://iko-yo.net/events/587915",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -334,9 +334,63 @@
       "id": 17
     },
     {
+      "title": "【青葉台・12/10】0歳からOK！歌って動いて、ミニコンサートも！",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/588048",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "【紅葉・見ごろ】大磯城山公園",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/604820",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "nature"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
+    },
+    {
+      "title": "12/10～13、24～25　クリスマスアペリティーボ",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/615207",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 20
+    },
+    {
       "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-12-09",
-      "endDate": "2026-12-09",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
       "place": "神奈川県",
       "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
       "source": "ikoy",
@@ -349,7 +403,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 18
+      "id": 21
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫",
@@ -367,7 +421,7 @@
       ],
       "area": "other",
       "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
-      "id": 19
+      "id": 22
     },
     {
       "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
@@ -385,7 +439,7 @@
       ],
       "area": "other",
       "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
-      "id": 20
+      "id": 23
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -403,7 +457,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 21
+      "id": 24
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -421,7 +475,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 22
+      "id": 25
     },
     {
       "title": "WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマーシブ・エクスペリエンス）",
@@ -439,7 +493,7 @@
       ],
       "area": "other",
       "desc": "『はらぺこあおむし』をはじめとする、絵本作家エリック・カールの作品世界を体感できる没入型イベント「WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマ",
-      "id": 23
+      "id": 26
     }
   ]
 }
