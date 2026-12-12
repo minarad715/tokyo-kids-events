@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11T13:20:33.416289",
+  "updated": "2026-12-12T13:25:33.549863",
   "region": "saitama",
-  "count": 16,
+  "count": 11,
   "events": [
     {
       "title": "TSQ presents「MYSTERY GATE」",
@@ -67,47 +67,47 @@
       "id": 3
     },
     {
-      "title": "香りも楽しめる本物のクリスマスリース作り！お部屋に広がる森の香り",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "title": "わくわくファミリーコンサート クリスマスパーティ",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/613405",
+      "url": "https://iko-yo.net/events/602239",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "concert"
       ],
       "area": "other",
       "desc": "",
       "id": 4
     },
     {
-      "title": "【川口市】ディズニー英語システム　わくわく英語PARK♪",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "title": "12月12日開催！クリスマスフォトブース撮影会＠大宮第三公園",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/617735",
+      "url": "https://iko-yo.net/events/610813",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "nature"
       ],
       "area": "other",
       "desc": "",
       "id": 5
     },
     {
-      "title": "フリースクール活動発表会",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "title": "十二日まち",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618506",
+      "url": "https://iko-yo.net/events/612628",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -121,29 +121,11 @@
       "id": 6
     },
     {
-      "title": "秩父長瀞岩畳・水上遊覧体験「冬のツインカヌー体験クルーズ」",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "title": "これからシニア犬とどう向き合っていくか🍀おうちでできるアロマケア",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/619146",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 7
-    },
-    {
-      "title": "英語カフェ@さいたま｜初心者OK・リアル交流・一人一人の発話量",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/569452",
+      "url": "https://iko-yo.net/events/612739",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -154,14 +136,32 @@
       ],
       "area": "other",
       "desc": "",
+      "id": 7
+    },
+    {
+      "title": "JAFデー化石発掘体験・地層見学ツアー",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/613754",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
       "id": 8
     },
     {
-      "title": "けやきひろば クリスマスマーケット2026",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "title": "チビゲキVOL.8「セロ唄いのゴーシュ」",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/613643",
+      "url": "https://iko-yo.net/events/614594",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -175,11 +175,11 @@
       "id": 9
     },
     {
-      "title": "『ハンギングべース』ワイヤークラフト/ワイヤーアート/埼玉県",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "title": "第73回星川夜市 ～HOSHIKAWA Night Bazar～",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/615340",
+      "url": "https://iko-yo.net/events/614730",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -193,99 +193,9 @@
       "id": 10
     },
     {
-      "title": "【ピオニウォーク東松山】市原淳作品展＆サイン会ワークショップ",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/616698",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "アフリカン現代アートティンガティンガ原画展 ＠そごう大宮店",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/614866",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "小さなお子様でも簡単絵付け「豆皿作り」",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618636",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "クリスマス特別企画【グッド・トイＣａｆｅ】",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618805",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "粘土で作って本格焼成！2027未プレート",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "place": "埼玉県",
-      "url": "https://iko-yo.net/events/619159",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
       "title": "秋の魚沼市で新米を食べ歩き♪紅葉も美しい国内有数の米どころで炊きたての絶品コシヒカリ定食を堪能♪",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
+      "date": "2026-12-12",
+      "endDate": "2026-12-12",
       "place": "埼玉県",
       "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
       "source": "ikoy",
@@ -298,7 +208,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 16
+      "id": 11
     }
   ]
 }
