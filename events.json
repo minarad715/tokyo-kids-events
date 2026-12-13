@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:24:50.373260",
+  "updated": "2026-12-13T11:19:28.125956",
   "region": "tokyo",
   "count": 51,
   "events": [
@@ -215,8 +215,8 @@
     },
     {
       "title": "文字サイズ",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都",
       "url": "https://kodomo-smile.metro.tokyo.lg.jp/events",
       "source": "tokyo",
@@ -287,8 +287,8 @@
     },
     {
       "title": "東京の子どもイベント【2026年12月】今月行ける16選｜無料・週末カレンダー・冬休み",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都",
       "url": "https://www.kids-event.jp/tips/tokyo-kids-event-monthly/",
       "source": "kids",
@@ -576,8 +576,8 @@
     },
     {
       "title": "東京よみうり水族館",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都",
       "url": "https://www.kids-event.jp/spot/2027summer_tokyo_yomiuri_aquarium/",
       "source": "kids",
@@ -612,8 +612,8 @@
     },
     {
       "title": "ＴＯＨＯシネマズ ギフトカード（5,000円分）プレゼント！",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都",
       "url": "https://www.kids-event.jp/present/20261109_baby_club_theater/",
       "source": "kids",
@@ -648,8 +648,8 @@
     },
     {
       "title": "2026年 親子で楽しむ冬・クリスマス・冬休みイベント！",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都",
       "url": "https://www.kids-event.jp/special/2026winter_event/",
       "source": "kids",
@@ -756,11 +756,11 @@
       "id": 40
     },
     {
-      "title": "東京交響楽団 第748回定期演奏会",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "東京都交響楽団 プロムナードコンサートNo.421",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202603161318107.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202605222933918.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -776,11 +776,11 @@
       "id": 41
     },
     {
-      "title": "THE CLASSICAL LEGEND!! コンサート session2",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "東京交響楽団 川崎定期演奏会 第108回",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202608183535070.html",
+      "url": "https://www.concertsquare.jp/blog/2026/20260410548486.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -796,11 +796,11 @@
       "id": 42
     },
     {
-      "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "Orchestra Lilas 第2回演奏会",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202611053875279.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -816,11 +816,11 @@
       "id": 43
     },
     {
-      "title": "名古屋フィルハーモニー交響楽団 第551回定期演奏会",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/20260522504723.html",
+      "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -836,11 +836,11 @@
       "id": 44
     },
     {
-      "title": "新宿交響楽団 第72回定期演奏会",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "田中洋太＆銀河オーケストラメンバー クリスマスコンサート",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202610199563751.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609292559198.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -856,11 +856,11 @@
       "id": 45
     },
     {
-      "title": "田中洋太＆銀河オーケストラメンバー クリスマスコンサート",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "東京二期会 シューマン『ゲーテの「ファウスト」の情景』",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609292559198.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202605222397360.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -876,11 +876,11 @@
       "id": 46
     },
     {
-      "title": "Orchestra Lilas 第2回演奏会",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "弦楽四重奏の会　第14回ベートーヴェン弦楽四重奏曲全曲演奏第2日",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202611053875279.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202605147565788.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -896,11 +896,11 @@
       "id": 47
     },
     {
-      "title": "関西フィルハーモニー管弦楽団 「第九」特別演奏会",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "第三回めろんオーケストラコンサート〜クリスマスマーケット〜",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202605229597811.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202612012818643.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -916,11 +916,11 @@
       "id": 48
     },
     {
-      "title": "東京二期会コンチェルタンテ・シリーズ シューマン『ゲーテの「ファウスト」の情景』",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "アルモニア交響楽団 第1回定期演奏会",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202605225078864.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609275730246.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -936,11 +936,11 @@
       "id": 49
     },
     {
-      "title": "前原梨理ヴァイオリン&小暮浩史ギター デュオリサイタル",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
+      "title": "Immersive Sound Orchestra ウインターコンサート’26",
+      "date": "2026-12-13",
+      "endDate": "2026-12-13",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202611282550412.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609282204163.html",
       "source": "concert",
       "cost": "free",
       "ages": [
