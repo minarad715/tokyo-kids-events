@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T12:02:50.751252",
+  "updated": "2026-12-15T18:00:17.862633",
   "region": "tokyo",
-  "count": 21,
+  "count": 22,
   "events": [
     {
       "title": "ACN presents代々木フォレスト・オブ・ライツ ～光の森～",
@@ -151,6 +151,27 @@
       "id": 7
     },
     {
+      "title": "SPRING LOVE 春風 2027",
+      "date": "2027-03-27",
+      "endDate": "2027-03-28",
+      "place": "東京都",
+      "url": "https://www.yoyogikoen.info/spring-love-harukaze-2027/",
+      "source": "yoyogi",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
       "title": "OKINAWA FES Milafete",
       "date": "2027-05-08",
       "endDate": "2027-05-09",
@@ -169,7 +190,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 8
+      "id": 9
     },
     {
       "title": "第27回タイフェスティバル東京",
@@ -190,7 +211,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 9
+      "id": 10
     },
     {
       "title": "第5回ガウマルジョス！！ジョージアフェスティバル",
@@ -211,12 +232,12 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 10
+      "id": 11
     },
     {
       "title": "文字サイズ",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都",
       "url": "https://kodomo-smile.metro.tokyo.lg.jp/events",
       "source": "tokyo",
@@ -229,34 +250,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 11
-    },
-    {
-      "title": "田中洋太＆銀河オーケストラメンバー クリスマスコンサート",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
-      "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609292559198.html",
-      "source": "concert",
-      "cost": "free",
-      "ages": [
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "concert"
-      ],
-      "area": "other",
-      "desc": "",
       "id": 12
     },
     {
-      "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "田中洋太＆銀河オーケストラメンバー クリスマスコンサート",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609292559198.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -272,11 +273,11 @@
       "id": 13
     },
     {
-      "title": "ヨコハマベイフィルハーモニー　ウィンターコンサート2026",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202610307084945.html",
+      "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -293,8 +294,8 @@
     },
     {
       "title": "東京大学フィロムジカ交響楽団　第65回定期演奏会",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/20261206141745.html",
       "source": "concert",
@@ -312,11 +313,11 @@
       "id": 15
     },
     {
-      "title": "Immersive Sound Orchestra ウインターコンサート’26",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "ヨコハマベイフィルハーモニー　ウィンターコンサート2026",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609282204163.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202610307084945.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -332,11 +333,11 @@
       "id": 16
     },
     {
-      "title": "アルモニア交響楽団 第1回定期演奏会",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "Immersive Sound Orchestra ウインターコンサート’26",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609275730246.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609282204163.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -352,11 +353,11 @@
       "id": 17
     },
     {
-      "title": "第59回全同志社メサイア演奏会",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "アルモニア交響楽団 第1回定期演奏会",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202610293188041.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609275730246.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -372,11 +373,11 @@
       "id": 18
     },
     {
-      "title": "菅野雅紀ピアノリサイタルvol.14",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "PLAYGROUND クリスマス・ソワレ（ピアノコンサート）",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/20261124303959.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202612057172515.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -392,11 +393,11 @@
       "id": 19
     },
     {
-      "title": "PLAYGROUND クリスマス・ソワレ（ピアノコンサート）",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "美しすぎるパイプオルガンとヴァイオリンの世界",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202612057172515.html",
+      "url": "https://www.concertsquare.jp/blog/2027/202611105822637.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -412,11 +413,11 @@
       "id": 20
     },
     {
-      "title": "東京学芸大学管弦楽団 第61回定期演奏会",
-      "date": "2026-12-14",
-      "endDate": "2026-12-14",
+      "title": "ザ・チェンバーブラス",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202610111173702.html",
+      "url": "https://www.concertsquare.jp/blog/2027/20261104111024.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -430,6 +431,26 @@
       "area": "other",
       "desc": "",
       "id": 21
+    },
+    {
+      "title": "大江戸交響楽団　第25回定期演奏会",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
+      "place": "東京都内",
+      "url": "https://www.concertsquare.jp/blog/2026/202602054367654.html",
+      "source": "concert",
+      "cost": "free",
+      "ages": [
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 22
     }
   ]
 }
