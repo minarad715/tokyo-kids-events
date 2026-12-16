@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T18:00:36.531882",
+  "updated": "2026-12-16T10:53:17.149015",
   "region": "kanagawa",
-  "count": 22,
+  "count": 9,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -130,6 +130,27 @@
       "id": 6
     },
     {
+      "title": "酒処 鍋小屋 2027 supported by ダイショー",
+      "date": "2027-01-16",
+      "endDate": "2027-01-31",
+      "place": "神奈川県",
+      "url": "https://www.yokohamaevent.info/nabegoya-2027/",
+      "source": "yokohama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 7
+    },
+    {
       "title": "GREEN×EXPO 2027（２０２７年国際園芸博覧会）",
       "date": "2027-03-19",
       "endDate": "2027-09-26",
@@ -148,7 +169,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 7
+      "id": 8
     },
     {
       "title": "GREENROOM FESTIVAL’27",
@@ -169,259 +190,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 8
-    },
-    {
-      "title": "なもり画業20周年記念作品展 七森中美術部",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/609167",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
       "id": 9
-    },
-    {
-      "title": "マークイズみなとみらい12月 赤ちゃんとPLAYTIMEinキドキド",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/613188",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 10
-    },
-    {
-      "title": "12月 赤ちゃんとPLAYTIMEinキドキド★たまプラーザテラス店",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615842",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "湯河原温泉　みかん狩り",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/593569",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "【藤沢/秋葉原】2個作成【ウエットティッシュケースデコ＆ロゼット】",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/528079",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "もう一度始めよう💖武蔵小杉ベリーダンス【経験者向】",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/532197",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "【講座リニューアル割引中！】俳優と俳優志望者のための本気の演技講座",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/612337",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "チャレンジ！かいこプログラム『たのしいかいこの発表会』",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616081",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "12/15（火）12/18（金）｜鶴見・生麦｜撮影付きクリスマス会",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616126",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "共催展「2026年度　茅ヶ崎寒川地区　中学校美術作品展」",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617848",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
-    },
-    {
-      "title": "初めてのテーマパークダンス",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/604629",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 19
-    },
-    {
-      "title": "成長に合わせて進める！おくちを育む離乳食教室★専門歯科衛生士が指導",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/574220",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 20
-    },
-    {
-      "title": "【0歳～・単発制】リトミックなかよしランド　2026年度後期クラス",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/585142",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 21
-    },
-    {
-      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "神奈川県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 22
     }
   ]
 }

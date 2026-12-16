@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T18:01:41.555205",
+  "updated": "2026-12-16T10:54:47.359178",
   "region": "chiba",
-  "count": 7,
+  "count": 17,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -149,6 +149,186 @@
       "area": "other",
       "desc": "",
       "id": 7
+    },
+    {
+      "title": "ころんと華やぐ♪ お正月のボールアレンジ",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/615332",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
+      "title": "キューバンサルサレッスン【水曜・本八幡】",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/619422",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 9
+    },
+    {
+      "title": "日本のおもてなし ～クリスマス×日本文化紹介～",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/617902",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
+      "title": "Christmas Market in 船橋競馬場2026",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/616355",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "【紅葉・見ごろ】十枝の森",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/612713",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "【1月募集中】ベビーマッサージ千葉市生涯学習センター教室",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/611761",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "ちびっ子パーク",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/612187",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "イルミネーション☆点灯中☆",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/535455",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "初心者歓迎！ 12月親子サバゲー　in　BATTLE",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/617938",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "place": "千葉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
     }
   ]
 }
