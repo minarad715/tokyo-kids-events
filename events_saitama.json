@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-16T10:54:12.524949",
+  "updated": "2026-12-17T04:24:02.276526",
   "region": "saitama",
-  "count": 3,
+  "count": 19,
   "events": [
+    {
+      "title": "COCOON CITY Christmas Market 2026",
+      "date": "2026-12-25",
+      "endDate": "2026-12-25",
+      "place": "埼玉県",
+      "url": "https://www.saitama-shintoshin.com/cocoon-city-christmas-market-2026/",
+      "source": "saitama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 1
+    },
     {
       "title": "TSQ presents「MYSTERY GATE」",
       "date": "2027-03-31",
@@ -22,7 +43,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 1
+      "id": 2
     },
     {
       "title": "ある料理人が遺した謎",
@@ -43,7 +64,112 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 2
+      "id": 3
+    },
+    {
+      "title": "けやきひろばクリスマスマーケット2026 WHITE SNOW CHRISTMAS",
+      "date": "2026-12-11",
+      "endDate": "2026-12-25",
+      "place": "埼玉県",
+      "url": "https://www.saitama-shintoshin.com/keyaki-hiroba-christmas-market-2026/",
+      "source": "saitama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 4
+    },
+    {
+      "title": "BUZZ GOSPEL 2026 ゴスペルクリスマスコンサート",
+      "date": "2026-12-19",
+      "endDate": "2026-12-20",
+      "place": "埼玉県",
+      "url": "https://www.saitama-shintoshin.com/buzz-gospel-christmas-concert-2026/",
+      "source": "saitama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 5
+    },
+    {
+      "title": "JAM HEADS 7th Digital Single“ふゆキュン”リリース記念フリーライブツアー @ けやきひろば",
+      "date": "2026-12-23",
+      "endDate": "2026-12-23",
+      "place": "埼玉県",
+      "url": "https://www.saitama-shintoshin.com/jam-heads-fuyukyun-free-live-2026/",
+      "source": "saitama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 6
+    },
+    {
+      "title": "タコスカーニバル 2027",
+      "date": "2027-01-08",
+      "endDate": "2027-01-12",
+      "place": "埼玉県",
+      "url": "https://www.saitama-shintoshin.com/tacos-carnival-2027/",
+      "source": "saitama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 7
+    },
+    {
+      "title": "第22回さいたま新都心大道芸フェスティバル",
+      "date": "2027-01-16",
+      "endDate": "2027-01-17",
+      "place": "埼玉県",
+      "url": "https://www.saitama-shintoshin.com/saitama-shintoshin-street-performance-festival-2027/",
+      "source": "saitama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
     },
     {
       "title": "さいたまマラソン",
@@ -64,7 +190,187 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 3
+      "id": 9
+    },
+    {
+      "title": "「さいたま ARTブリッジ2026」ワークショップ「“ひかりの...",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/618573",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
+      "title": "木のゆかハイハイレース（12月4・11・18日）",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/618431",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "自分だけのククサを磨く体験＆窯焼きピザランチ（12月）",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/618333",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "【吉川美南】　参加費無料☆サンタさんを探そう！",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/613013",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "湖畔のクリスマスマーケット（メッツァの北欧クリスマス2026）",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614432",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "フィンランドダンスパフォーマンス＆ワークショップ",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614434",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "キッズマネーセミナー",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/616119",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "【DCMさいたま蓮沼店】12月DIYイベント",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/611512",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "【吉川美南】　参加費無料☆アドベントカレンダーを作ろう♪",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/611528",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
+      "place": "埼玉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
     }
   ]
 }

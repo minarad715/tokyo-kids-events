@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:52:21.575254",
+  "updated": "2026-12-17T04:23:18.759693",
   "region": "tokyo",
   "count": 22,
   "events": [
@@ -236,8 +236,8 @@
     },
     {
       "title": "文字サイズ",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都",
       "url": "https://kodomo-smile.metro.tokyo.lg.jp/events",
       "source": "tokyo",
@@ -254,8 +254,8 @@
     },
     {
       "title": "田中洋太＆銀河オーケストラメンバー クリスマスコンサート",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/202609292559198.html",
       "source": "concert",
@@ -274,8 +274,8 @@
     },
     {
       "title": "東京大学フィロムジカ交響楽団　第65回定期演奏会",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/20261206141745.html",
       "source": "concert",
@@ -294,8 +294,8 @@
     },
     {
       "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
       "source": "concert",
@@ -314,8 +314,8 @@
     },
     {
       "title": "美しすぎるパイプオルガンとヴァイオリンの世界",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2027/202611105822637.html",
       "source": "concert",
@@ -334,8 +334,8 @@
     },
     {
       "title": "ヨコハマベイフィルハーモニー　ウィンターコンサート2026",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/202610307084945.html",
       "source": "concert",
@@ -353,11 +353,11 @@
       "id": 17
     },
     {
-      "title": "Immersive Sound Orchestra ウインターコンサート’26",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "title": "ザ・チェンバーブラス",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609282204163.html",
+      "url": "https://www.concertsquare.jp/blog/2027/20261104111024.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -374,8 +374,8 @@
     },
     {
       "title": "アルモニア交響楽団 第1回定期演奏会",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/202609275730246.html",
       "source": "concert",
@@ -393,11 +393,11 @@
       "id": 19
     },
     {
-      "title": "ザ・チェンバーブラス",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "title": "Immersive Sound Orchestra ウインターコンサート’26",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/20261104111024.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609282204163.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -414,8 +414,8 @@
     },
     {
       "title": "PLAYGROUND クリスマス・ソワレ（ピアノコンサート）",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/202612057172515.html",
       "source": "concert",
@@ -433,11 +433,11 @@
       "id": 21
     },
     {
-      "title": "東京学芸大学管弦楽団 第61回定期演奏会",
-      "date": "2026-12-16",
-      "endDate": "2026-12-16",
+      "title": "第59回全同志社メサイア演奏会",
+      "date": "2026-12-17",
+      "endDate": "2026-12-17",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202610111173702.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202610293188041.html",
       "source": "concert",
       "cost": "free",
       "ages": [
