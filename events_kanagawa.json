@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T04:23:40.645807",
+  "updated": "2026-12-18T03:42:50.738429",
   "region": "kanagawa",
-  "count": 18,
+  "count": 10,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -109,6 +109,27 @@
       "id": 5
     },
     {
+      "title": "スイーツパレード ～ストロベリー～",
+      "date": "2027-01-13",
+      "endDate": "2027-01-14",
+      "place": "神奈川県",
+      "url": "https://www.yokohamaevent.info/sweets-parade-strawberry-2027/",
+      "source": "yokohama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 6
+    },
+    {
       "title": "ドズル社 POP UP SHOP『Holiday MARKET』",
       "date": "2027-01-15",
       "endDate": "2027-01-24",
@@ -127,7 +148,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 6
+      "id": 7
     },
     {
       "title": "酒処 鍋小屋 2027 supported by ダイショー",
@@ -148,7 +169,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 7
+      "id": 8
     },
     {
       "title": "GREEN×EXPO 2027（２０２７年国際園芸博覧会）",
@@ -169,7 +190,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 8
+      "id": 9
     },
     {
       "title": "GREENROOM FESTIVAL’27",
@@ -190,170 +211,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 9
-    },
-    {
-      "title": "桜美林大学クワイヤー12月17日(木)クリスマスミニコンサート",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/609616",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "concert",
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
       "id": 10
-    },
-    {
-      "title": "【テラスモール湘南店】2026年 12月の1歳のお誕生日会🎂",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/610404",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "岩間でシネマ　第17回　最強のふたり",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/601839",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "【マークイズみなとみらい】12月親子でふれあうボールあそび",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/613198",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "12月「ボブルス赤ちゃんエクササイズ」キドキドたまプラーザテラス店",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615845",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "【12月17日(木)開催】赤ちゃんイベント♪クリスマスイベント",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616754",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "かわいい布でヘアーバンドをつくりましょう♪",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616935",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "☆少人数制のレッスン☆ ゆっくり丁寧な指導！JAZZ FUNK♪",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/518159",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "place": "神奈川県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
     }
   ]
 }

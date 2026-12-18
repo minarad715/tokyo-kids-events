@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T04:24:45.350509",
+  "updated": "2026-12-18T03:44:21.190422",
   "region": "chiba",
-  "count": 7,
+  "count": 14,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -67,6 +67,48 @@
       "id": 3
     },
     {
+      "title": "マクハリイルミ26/27",
+      "date": "2027-01-31",
+      "endDate": "2027-01-31",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/makuhari-illumi-2026-2027/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 4
+    },
+    {
+      "title": "幕張謎解迷宮(ミステリーラビリンス)",
+      "date": "2027-05-09",
+      "endDate": "2027-05-09",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/makuhari-mystery-labyrinth-2026-2027/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 5
+    },
+    {
       "title": "INAWAN Christmas",
       "date": "2026-12-12",
       "endDate": "2026-12-13",
@@ -85,7 +127,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 4
+      "id": 6
     },
     {
       "title": "BOTANICA LOVE CHRISTMAS",
@@ -106,7 +148,49 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 5
+      "id": 7
+    },
+    {
+      "title": "クリスマスビュッフェ",
+      "date": "2026-12-19",
+      "endDate": "2026-12-25",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/hotel-springs-makuhari-christmas-buffet-2026/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 8
+    },
+    {
+      "title": "クリスマスディナー【オーシャンテーブル】",
+      "date": "2026-12-24",
+      "endDate": "2026-12-25",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/ocean-table-christmas-dinner-2026/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 9
     },
     {
       "title": "2026稲毛海浜公園ウインターマラソン",
@@ -127,14 +211,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 6
+      "id": 10
     },
     {
-      "title": "冬のさつまいも博2027",
-      "date": "2027-02-09",
-      "endDate": "2027-02-14",
+      "title": "ジャパンキャンピングカーショー2027",
+      "date": "2027-02-05",
+      "endDate": "2027-02-08",
       "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/winter-satsumaimo-haku-2027/",
+      "url": "https://www.inageseasidepark.com/japan-camping-car-show-2027/",
       "source": "chiba_park",
       "cost": "paid",
       "ages": [
@@ -148,7 +232,70 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 7
+      "id": 11
+    },
+    {
+      "title": "冬のさつまいも博2027",
+      "date": "2027-02-09",
+      "endDate": "2027-02-14",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/satsumaimo-expo-2027-winter/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "ワンダーフェスティバル2027[冬]",
+      "date": "2027-02-13",
+      "endDate": "2027-02-14",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/wonder-festival-2027-winter/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "稲毛海浜公園フリーマーケット",
+      "date": "2027-02-28",
+      "endDate": "2027-02-28",
+      "place": "千葉県",
+      "url": "https://www.inageseasidepark.com/inage-seaside-park-flea-market-2027-02/",
+      "source": "chiba_park",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "nature"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
     }
   ]
 }
