@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T03:42:50.738429",
+  "updated": "2026-12-19T03:38:18.304697",
   "region": "kanagawa",
-  "count": 10,
+  "count": 31,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -212,6 +212,384 @@
       "area": "other",
       "desc": "",
       "id": 10
+    },
+    {
+      "title": "【12/19長津田】おやこが幸せになる♪　クリスマスおはなし音楽会",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/603069",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "第12回目ムーンウォーク世界大会",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/603693",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "0歳からのわくわくコンサート「クリスマス★パーティ」横浜2026",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/606045",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "baby"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "【参加無料・申込不要】子どもサイエンスフェスティバル茅ヶ崎大会",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/608016",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "サタデーナイトコンサート～音のお城巡り　戦国時代×ドラゴンクエスト～",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/608321",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "クリスマスコンサート2026 ～サンタさんのプレゼント工場～",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/611699",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "子どものアトリエ　 クリスマス会",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/612911",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "オルガンの旅 in 葉山 毛利文香＆大平健介 クリスマス・コンサート",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/613227",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "12月19日(土)開催！【港北公会堂】手形・足形アートワークショップ",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/614879",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
+    },
+    {
+      "title": "シーサイドクリスマスレストラン2026",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/615285",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 20
+    },
+    {
+      "title": "リストランテAO SUNSET JAZZ LOUNGE ＆ C...",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/615286",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 21
+    },
+    {
+      "title": "マリブファームクリスマス2026",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/615287",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 22
+    },
+    {
+      "title": "しめ縄飾りワークショップ",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/615295",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 23
+    },
+    {
+      "title": "サンセットジャズラウンジ＆選べるクリスマスディナー",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/615650",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 24
+    },
+    {
+      "title": "クリスマスファミリーシアター【キング・オブ・キングス】",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/616918",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 25
+    },
+    {
+      "title": "没入型VRアドベンチャー『ライフクロニクルズ いのちの起源をめぐる旅』で、45億年前の地球誕生から太古の海、恐竜が支配する時代へとタイムトラベル！",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/report/20261211_lifechronicles/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "圧倒的な没入体験ができることで話題の大型VR体験施設「イマーシブジャーニー 横浜」にて、2026年12月15日（火）から待望の新作『ライフクロニクルズ いのちの起源をめぐる旅』が常設公開！ 子どもたちが大好きな恐竜の世界も体験できるとあって",
+      "id": 26
+    },
+    {
+      "title": "アートリンク in 横浜赤レンガ倉庫",
+      "date": "2026-11-28",
+      "endDate": "2027-02-14",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/event/20261128_yokohama_artrink/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
+      "id": 27
+    },
+    {
+      "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
+      "date": "2026-12-15",
+      "endDate": "2026-12-15",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/spot/20261215_lifecronicles/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
+      "id": 28
+    },
+    {
+      "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
+      "date": "2026-12-05",
+      "endDate": "2027-02-28",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/event/20261205_winterwonderpark/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
+      "id": 29
+    },
+    {
+      "title": "えらぶ！ ポケモン イルミネーション 1025",
+      "date": "2026-11-25",
+      "endDate": "2026-11-25",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/event/20261125_erabupokemon/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
+      "id": 30
+    },
+    {
+      "title": "WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマーシブ・エクスペリエンス）",
+      "date": "2026-12-25",
+      "endDate": "2027-03-28",
+      "place": "神奈川県",
+      "url": "https://www.kids-event.jp/event/20261225_ericcarleimmersive/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "『はらぺこあおむし』をはじめとする、絵本作家エリック・カールの作品世界を体感できる没入型イベント「WORLD OF ERIC CARLE’S VERY IMMERSIVE EXPERIENCE（ワールド・オブ・エリック・カール ベリー・イマ",
+      "id": 31
     }
   ]
 }

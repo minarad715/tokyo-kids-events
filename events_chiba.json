@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T03:44:21.190422",
+  "updated": "2026-12-19T03:39:22.223589",
   "region": "chiba",
-  "count": 14,
+  "count": 25,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -296,6 +296,205 @@
       "area": "other",
       "desc": "",
       "id": 14
+    },
+    {
+      "title": "けんけんくじら『おはなしくじらのおもちゃばこ』（舞台劇）",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/612135",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "stage"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "ＳＯＭＰＯボールゲームフェスタ in 袖ケ浦",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/613708",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "【柏】参加無料☆クリスマスイベント🎅サンタさんがやってくる!",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614146",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "うたってかなでよう！クリスマスコンサート【おおたかの森】",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/617954",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "プチレシピメイクキッチン inカンドゥー幕張",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/619285",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
+    },
+    {
+      "title": "クリスマス会 presented by 子ども食堂『ちーあい食堂』",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/619691",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 20
+    },
+    {
+      "title": "未来のほいくのせんせいとクリスマスのサンタさん制作で遊ぼう🎅！",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/620394",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 21
+    },
+    {
+      "title": "PORT SQUARE DAY　第6回問屋町音楽祭",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/620518",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 22
+    },
+    {
+      "title": "市民音楽セミナー2026　ママさんぶらす成果発表コンサート",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/620747",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 23
+    },
+    {
+      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "place": "千葉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 24
+    },
+    {
+      "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
+      "date": "2026-11-24",
+      "endDate": "2026-12-25",
+      "place": "千葉県",
+      "url": "https://www.kids-event.jp/report/20261123_chiikawa_christmasmarket/",
+      "source": "kids",
+      "cost": "paid",
+      "ages": [
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
+      "id": 25
     }
   ]
 }
