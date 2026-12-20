@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:38:18.304697",
+  "updated": "2026-12-20T03:21:11.929472",
   "region": "kanagawa",
   "count": 31,
   "events": [
@@ -214,29 +214,11 @@
       "id": 10
     },
     {
-      "title": "【12/19長津田】おやこが幸せになる♪　クリスマスおはなし音楽会",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "臨港パークフリーマーケット（12月）",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/603069",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "concert"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "第12回目ムーンウォーク世界大会",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/603693",
+      "url": "https://iko-yo.net/events/600092",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -247,14 +229,32 @@
       ],
       "area": "other",
       "desc": "",
+      "id": 11
+    },
+    {
+      "title": "わくわく！クリスマス コンサート～絵本で楽しむくるみわり人形 |",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/605146",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
       "id": 12
     },
     {
-      "title": "0歳からのわくわくコンサート「クリスマス★パーティ」横浜2026",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "0歳から楽しむクラッシックからJAZZ参加型コンサート",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/606045",
+      "url": "https://iko-yo.net/events/607252",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -268,32 +268,33 @@
       "id": 13
     },
     {
-      "title": "【参加無料・申込不要】子どもサイエンスフェスティバル茅ヶ崎大会",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "たまプラーザ０歳からのはじめてのオーケストラクリスマスコンサート",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/608016",
+      "url": "https://iko-yo.net/events/610421",
       "source": "ikoy",
-      "cost": "free",
+      "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "concert"
       ],
       "area": "other",
       "desc": "",
       "id": 14
     },
     {
-      "title": "サタデーナイトコンサート～音のお城巡り　戦国時代×ドラゴンクエスト～",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "【0歳児からOK♪】12/20(日) クリスマスファミリーコンサート",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/608321",
+      "url": "https://iko-yo.net/events/610817",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
+        "baby",
         "family"
       ],
       "cats": [
@@ -304,29 +305,29 @@
       "id": 15
     },
     {
-      "title": "クリスマスコンサート2026 ～サンタさんのプレゼント工場～",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "三之宮比々多神社　年越大祓",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/611699",
+      "url": "https://iko-yo.net/events/615495",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "concert"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 16
     },
     {
-      "title": "子どものアトリエ　 クリスマス会",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "クリスマス特別企画 「ゴスペル・イン・文楽 in Yokohama」",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/612911",
+      "url": "https://iko-yo.net/events/616313",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -340,11 +341,30 @@
       "id": 17
     },
     {
-      "title": "オルガンの旅 in 葉山 毛利文香＆大平健介 クリスマス・コンサート",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "リトミック×ハーモニカ 音楽体験ワークショップ",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/613227",
+      "url": "https://iko-yo.net/events/616577",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert",
+        "workshop"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "横浜市青葉区「０歳からの・はじめてのオーケストラ」",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/616981",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -355,32 +375,14 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 18
-    },
-    {
-      "title": "12月19日(土)開催！【港北公会堂】手形・足形アートワークショップ",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/614879",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
       "id": 19
     },
     {
-      "title": "シーサイドクリスマスレストラン2026",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "ゴスペル・イン・文楽  〜伝統芸能でクリスマスを",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615285",
+      "url": "https://iko-yo.net/events/617062",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -394,11 +396,11 @@
       "id": 20
     },
     {
-      "title": "リストランテAO SUNSET JAZZ LOUNGE ＆ C...",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "国分寺台おはよう市場（朝市）",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615286",
+      "url": "https://iko-yo.net/events/617830",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -412,11 +414,11 @@
       "id": 21
     },
     {
-      "title": "マリブファームクリスマス2026",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "高津さんの市",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615287",
+      "url": "https://iko-yo.net/events/618881",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -430,11 +432,11 @@
       "id": 22
     },
     {
-      "title": "しめ縄飾りワークショップ",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "はじめての料理教室",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615295",
+      "url": "https://iko-yo.net/events/619015",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -448,36 +450,36 @@
       "id": 23
     },
     {
-      "title": "サンセットジャズラウンジ＆選べるクリスマスディナー",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "クリスマスマーケット～聖夜の音楽祭",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615650",
+      "url": "https://iko-yo.net/events/619085",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "concert"
       ],
       "area": "other",
       "desc": "",
       "id": 24
     },
     {
-      "title": "クリスマスファミリーシアター【キング・オブ・キングス】",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
+      "title": "ネイルチップワークショップ- 第1部 -",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
       "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616918",
+      "url": "https://iko-yo.net/events/619100",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "workshop"
       ],
       "area": "other",
       "desc": "",
