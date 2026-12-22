@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:43:36.837208",
+  "updated": "2026-12-22T05:17:32.307551",
   "region": "chiba",
   "count": 24,
   "events": [
@@ -298,11 +298,11 @@
       "id": 14
     },
     {
-      "title": "【12月限定】シュトレン風🎄外カリッ中もちっ！究極の米粉カヌレ♡",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "ころんと華やぐ♪ お正月のボールアレンジ",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/616219",
+      "url": "https://iko-yo.net/events/615334",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -316,66 +316,65 @@
       "id": 15
     },
     {
-      "title": "冬休み‼【冬期講習】単発サッカースクール開催！⚽",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "SAISONフットボールアカデミー",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/621135",
+      "url": "https://iko-yo.net/events/617012",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "sport"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 16
     },
     {
-      "title": "スポーツクライミング体験会～星空クライミング～",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "[12/22.12/23]おこさらまんち@新浦安市民プラザ",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/612177",
+      "url": "https://iko-yo.net/events/617084",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "workshop",
-        "sport"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 17
     },
     {
-      "title": "マザー牧場特別体験＆八天堂くりーむパン作り体験",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "【U-9】冬休み🎉キッズゲームズ5人制サッカー試合イベント開催！",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/615627",
+      "url": "https://iko-yo.net/events/621136",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "workshop"
+        "sport"
       ],
       "area": "other",
       "desc": "",
       "id": 18
     },
     {
-      "title": "【松戸】どこでもメジャー",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "市川市妙典　生後1ヶ月からのベビーマッサージ教室",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/617359",
+      "url": "https://iko-yo.net/events/615907",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -389,49 +388,50 @@
       "id": 19
     },
     {
-      "title": "秋のロボット工作ワークショップ",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "冬休み‼【冬期講習】単発サッカースクール開催！⚽",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/619465",
+      "url": "https://iko-yo.net/events/621135",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "workshop"
+        "sport"
       ],
       "area": "other",
       "desc": "",
       "id": 20
     },
     {
-      "title": "キッズプログラム「みんなでつくる！クリスマスツリー」",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "スポーツクライミング体験会～星空クライミング～",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/618282",
+      "url": "https://iko-yo.net/events/612177",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "workshop",
+        "sport"
       ],
       "area": "other",
       "desc": "",
       "id": 21
     },
     {
-      "title": "学校行けない子向けマンガ・イラスト教室無料体験会",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "title": "マザー牧場特別体験＆八天堂くりーむパン作り体験",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
-      "url": "https://iko-yo.net/events/603265",
+      "url": "https://iko-yo.net/events/615627",
       "source": "ikoy",
-      "cost": "free",
+      "cost": "paid",
       "ages": [
         "family"
       ],
@@ -444,8 +444,8 @@
     },
     {
       "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-21",
-      "endDate": "2026-12-21",
+      "date": "2026-12-22",
+      "endDate": "2026-12-22",
       "place": "千葉県",
       "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
       "source": "ikoy",
