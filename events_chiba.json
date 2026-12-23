@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T05:17:32.307551",
+  "updated": "2026-12-23T04:33:53.208455",
   "region": "chiba",
-  "count": 24,
+  "count": 15,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -298,169 +298,6 @@
       "id": 14
     },
     {
-      "title": "ころんと華やぐ♪ お正月のボールアレンジ",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/615334",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "SAISONフットボールアカデミー",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/617012",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "[12/22.12/23]おこさらまんち@新浦安市民プラザ",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/617084",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "【U-9】冬休み🎉キッズゲームズ5人制サッカー試合イベント開催！",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/621136",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "sport"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
-    },
-    {
-      "title": "市川市妙典　生後1ヶ月からのベビーマッサージ教室",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/615907",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 19
-    },
-    {
-      "title": "冬休み‼【冬期講習】単発サッカースクール開催！⚽",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/621135",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "sport"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 20
-    },
-    {
-      "title": "スポーツクライミング体験会～星空クライミング～",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/612177",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop",
-        "sport"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 21
-    },
-    {
-      "title": "マザー牧場特別体験＆八天堂くりーむパン作り体験",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://iko-yo.net/events/615627",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 22
-    },
-    {
-      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 23
-    },
-    {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
       "date": "2026-11-24",
       "endDate": "2026-12-25",
@@ -477,7 +314,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 24
+      "id": 15
     }
   ]
 }

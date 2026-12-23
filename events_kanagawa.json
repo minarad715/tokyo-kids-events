@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T05:16:29.964709",
+  "updated": "2026-12-23T04:32:26.136825",
   "region": "kanagawa",
-  "count": 30,
+  "count": 15,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -214,277 +214,6 @@
       "id": 10
     },
     {
-      "title": "クリスマス・パイプオルガン・コンサート2026",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/604384",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "concert"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 11
-    },
-    {
-      "title": "初めてのテーマパークダンス",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/604629",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 12
-    },
-    {
-      "title": "【箱根小涌園ユネッサン】獅子ゆず風呂＆ゆず湯",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/619900",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "ベイビーシアターワークショップ『影絵ワンダーランド』",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/614771",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "もう一度始めよう💖武蔵小杉ベリーダンス【経験者向】",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/532197",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "日吉/綱島で踊る♪初心者のためのベリーダンス 🔰",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/587915",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "【初心者向け】【少人数制】初めてのミシン教室",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/421368",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "大山寺　星まつり",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/615497",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
-    },
-    {
-      "title": "【12月3日・22日開催】赤ちゃんイベント♪1歳のお誕生日会",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/616753",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "baby"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 19
-    },
-    {
-      "title": "YOKOHAMA TAKASHIMAYA CHRISTMAS FES",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617696",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 20
-    },
-    {
-      "title": "冬晴れのろうけつ染めハンカチワークショップ",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617942",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "workshop"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 21
-    },
-    {
-      "title": "ヒグチユウコ×Takashimaya 重ね捺しスタンプラリー",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/619372",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 22
-    },
-    {
-      "title": "川崎競輪　桜花賞イベント",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/619604",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "nature",
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 23
-    },
-    {
-      "title": "【藤沢/秋葉原】2個作成【ウエットティッシュケースデコ＆ロゼット】",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/528079",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 24
-    },
-    {
-      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "神奈川県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 25
-    },
-    {
       "title": "没入型VRアドベンチャー『ライフクロニクルズ いのちの起源をめぐる旅』で、45億年前の地球誕生から太古の海、恐竜が支配する時代へとタイムトラベル！",
       "date": "2026-12-15",
       "endDate": "2026-12-15",
@@ -500,7 +229,7 @@
       ],
       "area": "other",
       "desc": "圧倒的な没入体験ができることで話題の大型VR体験施設「イマーシブジャーニー 横浜」にて、2026年12月15日（火）から待望の新作『ライフクロニクルズ いのちの起源をめぐる旅』が常設公開！ 子どもたちが大好きな恐竜の世界も体験できるとあって",
-      "id": 26
+      "id": 11
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫",
@@ -518,7 +247,7 @@
       ],
       "area": "other",
       "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
-      "id": 27
+      "id": 12
     },
     {
       "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
@@ -536,7 +265,7 @@
       ],
       "area": "other",
       "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
-      "id": 28
+      "id": 13
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -554,7 +283,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 29
+      "id": 14
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -572,7 +301,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 30
+      "id": 15
     }
   ]
 }
