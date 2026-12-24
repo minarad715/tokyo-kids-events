@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T04:32:26.136825",
+  "updated": "2026-12-24T04:39:10.798894",
   "region": "kanagawa",
-  "count": 15,
+  "count": 26,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -214,6 +214,204 @@
       "id": 10
     },
     {
+      "title": "【対面】己書おのれしょ幸座 ～神奈川県横須賀市（北下浦コミセン）～",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/400110",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "日吉/綱島で踊る♪初心者のためのベリーダンス 🔰",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/587915",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "クリスマスチャリティーコンサートVol.19",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/602563",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "しましまのおんがくたい×José　親子で楽しむラテン・クリスマス",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/611879",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "2026　Christmas　ファンタスティック＆花火クルーズ",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/612661",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "nature"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "オルガンの旅 in二宮 栗林瑛利子＆中田恵子 クリスマス・コンサート",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/613229",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "TOWERS Milight “UP”",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/616515",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "毛利文香＆大平健介 クリスマス・コンサート",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/594994",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "2026　クリスマスクルーズ",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/612660",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
+    },
+    {
+      "title": "箱根園　雪・そり遊び広場 2026-2027シーズン",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://iko-yo.net/events/616191",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 20
+    },
+    {
+      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "神奈川県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 21
+    },
+    {
       "title": "没入型VRアドベンチャー『ライフクロニクルズ いのちの起源をめぐる旅』で、45億年前の地球誕生から太古の海、恐竜が支配する時代へとタイムトラベル！",
       "date": "2026-12-15",
       "endDate": "2026-12-15",
@@ -229,7 +427,7 @@
       ],
       "area": "other",
       "desc": "圧倒的な没入体験ができることで話題の大型VR体験施設「イマーシブジャーニー 横浜」にて、2026年12月15日（火）から待望の新作『ライフクロニクルズ いのちの起源をめぐる旅』が常設公開！ 子どもたちが大好きな恐竜の世界も体験できるとあって",
-      "id": 11
+      "id": 22
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫",
@@ -247,7 +445,7 @@
       ],
       "area": "other",
       "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
-      "id": 12
+      "id": 23
     },
     {
       "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
@@ -265,7 +463,7 @@
       ],
       "area": "other",
       "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
-      "id": 13
+      "id": 24
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -283,7 +481,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 14
+      "id": 25
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -301,7 +499,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 15
+      "id": 26
     }
   ]
 }

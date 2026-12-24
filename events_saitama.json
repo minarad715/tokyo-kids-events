@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T04:33:09.712643",
+  "updated": "2026-12-24T04:39:33.635849",
   "region": "saitama",
-  "count": 9,
+  "count": 18,
   "events": [
     {
       "title": "COCOON CITY Christmas Market 2026",
@@ -191,6 +191,168 @@
       "area": "other",
       "desc": "",
       "id": 9
+    },
+    {
+      "title": "アフリカン現代アートティンガティンガ原画展 ＠そごう大宮店",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614866",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 10
+    },
+    {
+      "title": "ムーミン谷のクリスマス2026",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/596128",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 11
+    },
+    {
+      "title": "ひらめき‼︎色、いろ　さんかくアート",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/611765",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 12
+    },
+    {
+      "title": "フレサよしみイルミネーションフェスタ2026",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/612710",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 13
+    },
+    {
+      "title": "埼玉県道の駅スタンプラリー",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614454",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 14
+    },
+    {
+      "title": "【東浦和】参加無料☆　11/28～12/25　ミニツリーづくり★",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/614841",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "レイクタウン クリスマスマーケット2026",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/619277",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "西武園ゆうえんち「ノスタルジック・クリスマス」",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/619967",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
+      "date": "2026-12-24",
+      "endDate": "2026-12-24",
+      "place": "埼玉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
     }
   ]
 }
