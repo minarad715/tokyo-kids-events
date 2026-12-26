@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T04:21:42.385927",
+  "updated": "2026-12-26T04:19:57.498573",
   "region": "chiba",
-  "count": 15,
+  "count": 28,
   "events": [
     {
       "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
@@ -298,6 +298,241 @@
       "id": 14
     },
     {
+      "title": "みやもと三百人劇場「親子で楽しむ一日遅れのクリスマスコンサート」",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/601861",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert",
+        "stage"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 15
+    },
+    {
+      "title": "【東銀座5分！】はじめてのタヒチフィットネス〜千葉も♪　初心者向け",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/603971",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 16
+    },
+    {
+      "title": "オシャレに飾れる♪カラーしめ縄飾りで新年を迎えよう",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/616931",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 17
+    },
+    {
+      "title": "2027年☆ラッキーカラーでつくる開運サンキャッチャー",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/616937",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 18
+    },
+    {
+      "title": "【寳幢寺（ほうどうじ） 今年の感謝を竹あかりに込めてつくろう！】",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/617271",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 19
+    },
+    {
+      "title": "クリスマスジャズコンサート",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/617453",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 20
+    },
+    {
+      "title": "よみがえる大手門！ 佐倉城タイムトラベル",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/619835",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 21
+    },
+    {
+      "title": "０歳からの 〜 うたってあそぼ！りとみっくコンサート♪ ＠柏の葉",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/486088",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "concert"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 22
+    },
+    {
+      "title": "【柏】参加無料☆クリスマスイベント🎅ブーツdeおもしろ消しゴム",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614149",
+      "source": "ikoy",
+      "cost": "free",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 23
+    },
+    {
+      "title": "レイエス冬キャンプ2026",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614267",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 24
+    },
+    {
+      "title": "東成田駅と木の根トンネル｜成田空港の2つの異空間探検（12月）",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614606",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 25
+    },
+    {
+      "title": "成田空港見学ツアー たっぷり6時間！全ターミナル周遊フルコース...",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://iko-yo.net/events/614959",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 26
+    },
+    {
+      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "place": "千葉県",
+      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 27
+    },
+    {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
       "date": "2026-11-24",
       "endDate": "2026-12-25",
@@ -314,7 +549,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 15
+      "id": 28
     }
   ]
 }
