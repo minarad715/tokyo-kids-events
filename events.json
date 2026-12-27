@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T04:18:11.517398",
+  "updated": "2026-12-27T03:57:55.661088",
   "region": "tokyo",
   "count": 57,
   "events": [
@@ -320,8 +320,8 @@
     },
     {
       "title": "文字サイズ",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都",
       "url": "https://kodomo-smile.metro.tokyo.lg.jp/events",
       "source": "tokyo",
@@ -429,8 +429,8 @@
     },
     {
       "title": "ナルニア：魔術師のおい",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都",
       "url": "https://www.kids-event.jp/movie/20270211_narnia/",
       "source": "kids",
@@ -519,8 +519,8 @@
     },
     {
       "title": "東京の子どもイベント【2026年12月】今月行ける16選｜無料・週末カレンダー・冬休み",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都",
       "url": "https://www.kids-event.jp/tips/tokyo-kids-event-monthly/",
       "source": "kids",
@@ -808,8 +808,8 @@
     },
     {
       "title": "東京よみうり水族館",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都",
       "url": "https://www.kids-event.jp/spot/2027summer_tokyo_yomiuri_aquarium/",
       "source": "kids",
@@ -844,8 +844,8 @@
     },
     {
       "title": "ＴＯＨＯシネマズ ギフトカード（5,000円分）プレゼント！",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都",
       "url": "https://www.kids-event.jp/present/20261109_baby_club_theater/",
       "source": "kids",
@@ -880,8 +880,8 @@
     },
     {
       "title": "美しすぎるパイプオルガンとヴァイオリンの世界",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2027/202611105822637.html",
       "source": "concert",
@@ -900,8 +900,8 @@
     },
     {
       "title": "東京大学フィロムジカ交響楽団　第65回定期演奏会",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2026/20261206141745.html",
       "source": "concert",
@@ -920,8 +920,8 @@
     },
     {
       "title": "ザ・チェンバーブラス",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
       "url": "https://www.concertsquare.jp/blog/2027/20261104111024.html",
       "source": "concert",
@@ -939,11 +939,11 @@
       "id": 49
     },
     {
-      "title": "アルモニア交響楽団 第1回定期演奏会",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "大江戸交響楽団　第25回定期演奏会",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609275730246.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202602054367654.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -959,11 +959,11 @@
       "id": 50
     },
     {
-      "title": "大江戸交響楽団　第25回定期演奏会",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "Orchestra \"mimosa\" 9th Concert",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202602054367654.html",
+      "url": "https://www.concertsquare.jp/blog/2027/202612171271440.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -979,11 +979,11 @@
       "id": 51
     },
     {
-      "title": "Orchestra \"mimosa\" 9th Concert",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "フィルハーモニック・ソサィエティ・東京 10周年記念演奏会Ⅲ",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/202612171271440.html",
+      "url": "https://www.concertsquare.jp/blog/2027/202608029140995.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -999,11 +999,11 @@
       "id": 52
     },
     {
-      "title": "第7回 エイパ (APA) 中央線例会 年忘れコンサート",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "PHILHARMONIA KAIROS 演奏会",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202612112880599.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202609125506596.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -1019,11 +1019,11 @@
       "id": 53
     },
     {
-      "title": "フィルハーモニック・ソサィエティ・東京 10周年記念演奏会Ⅲ",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/202608029140995.html",
+      "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -1039,11 +1039,11 @@
       "id": 54
     },
     {
-      "title": "霜月音楽団 第3回演奏会",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "ショパン主要ピアノソロ作品全曲演奏会 vol.2",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202609227442986.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202611299261603.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -1059,11 +1059,11 @@
       "id": 55
     },
     {
-      "title": "Fließend Orchester（フリーセント オーケスター）第３回演奏会",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "共奏３ 〜クラシックコンサートの新しいカタチ",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2027/202611172511935.html",
+      "url": "https://www.concertsquare.jp/blog/2027/20260524659337.html",
       "source": "concert",
       "cost": "free",
       "ages": [
@@ -1079,11 +1079,11 @@
       "id": 56
     },
     {
-      "title": "ロス・ボラチョス",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
+      "title": "スペイン音楽のピアノ生演奏",
+      "date": "2026-12-27",
+      "endDate": "2026-12-27",
       "place": "東京都内",
-      "url": "https://www.concertsquare.jp/blog/2026/202612247500127.html",
+      "url": "https://www.concertsquare.jp/blog/2026/202611287326100.html",
       "source": "concert",
       "cost": "free",
       "ages": [
