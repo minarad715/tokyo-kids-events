@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T03:58:16.735754",
+  "updated": "2026-12-28T04:26:07.668831",
   "region": "kanagawa",
-  "count": 30,
+  "count": 17,
   "events": [
     {
       "title": "第38回金沢区民文化祭",
@@ -256,241 +256,6 @@
       "id": 12
     },
     {
-      "title": "第101回スポーツメイトラン新横浜鶴見川マラソン",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/607781",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "sport"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 13
-    },
-    {
-      "title": "アニバーサリーにぴったり！ケーキクッキー",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/610557",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 14
-    },
-    {
-      "title": "にゃぶ・12月度猫の譲渡会",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/614003",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 15
-    },
-    {
-      "title": "小黒恵子童謡記念館　リニューアルオープン10周年感謝デー",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/614774",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 16
-    },
-    {
-      "title": "人形劇「ごきげんなすてご」",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617144",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "stage"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 17
-    },
-    {
-      "title": "ファンタスティック・ガラコンサート２０２６【茅ヶ崎公演】",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617344",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "concert",
-        "stage"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 18
-    },
-    {
-      "title": "【12月27日開催】東神奈川けん玉＆筒けん交流会",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617857",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 19
-    },
-    {
-      "title": "保護犬譲渡会＠茅ヶ崎　【保護犬の会　by　GO！保護犬GO】",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/622300",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 20
-    },
-    {
-      "title": "推し活に！トレカケース風アイシングクッキー",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/582010",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 21
-    },
-    {
-      "title": "まんがの描き方講座",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/607232",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 22
-    },
-    {
-      "title": "終わらないクリスマスからの脱出",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/609061",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 23
-    },
-    {
-      "title": "【藤沢】回転のふしぎ！コマの科学",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://iko-yo.net/events/617365",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 24
-    },
-    {
-      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "神奈川県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
-      "source": "ikoy",
-      "cost": "paid",
-      "ages": [
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 25
-    },
-    {
       "title": "没入型VRアドベンチャー『ライフクロニクルズ いのちの起源をめぐる旅』で、45億年前の地球誕生から太古の海、恐竜が支配する時代へとタイムトラベル！",
       "date": "2026-12-15",
       "endDate": "2026-12-15",
@@ -506,7 +271,7 @@
       ],
       "area": "other",
       "desc": "圧倒的な没入体験ができることで話題の大型VR体験施設「イマーシブジャーニー 横浜」にて、2026年12月15日（火）から待望の新作『ライフクロニクルズ いのちの起源をめぐる旅』が常設公開！ 子どもたちが大好きな恐竜の世界も体験できるとあって",
-      "id": 26
+      "id": 13
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫",
@@ -524,7 +289,7 @@
       ],
       "area": "other",
       "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
-      "id": 27
+      "id": 14
     },
     {
       "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
@@ -542,7 +307,7 @@
       ],
       "area": "other",
       "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
-      "id": 28
+      "id": 15
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -560,7 +325,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 29
+      "id": 16
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -578,7 +343,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 30
+      "id": 17
     }
   ]
 }

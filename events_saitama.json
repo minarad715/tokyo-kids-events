@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T03:58:37.774419",
+  "updated": "2026-12-28T04:26:28.667372",
   "region": "saitama",
-  "count": 23,
+  "count": 24,
   "events": [
     {
       "title": "COCOON CITY Christmas Market 2026",
@@ -193,11 +193,11 @@
       "id": 9
     },
     {
-      "title": "マジカルおじさんの冬休みマジック教室＆テーブルマジック2026...",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "新しい年を華やかに彩る♪ 初心者歓迎！お正月フラワーアレンジメント",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/605777",
+      "url": "https://iko-yo.net/events/613406",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -211,29 +211,29 @@
       "id": 10
     },
     {
-      "title": "飯能のジビエを学ぶ！いただく命に感謝するツアー（12月）",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "『ファーストキックレッスン』小学生1～6年生の初心者向けサッカー教室",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618334",
+      "url": "https://iko-yo.net/events/596895",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
-        "family"
+        "elementary"
       ],
       "cats": [
-        "festival"
+        "sport"
       ],
       "area": "other",
       "desc": "",
       "id": 11
     },
     {
-      "title": "ミニ門松づくり　2026",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "【埼玉】自分のペースで学べるマンツーマン・個別指導のダンスレッスン",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618338",
+      "url": "https://iko-yo.net/events/601222",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -247,15 +247,15 @@
       "id": 12
     },
     {
-      "title": "ひのきのひつじさんづくり【12月27日】",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "『ゆる～い個サル』浮かしたシュート、接触禁止！小学生から参加OK！",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618440",
+      "url": "https://iko-yo.net/events/578782",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
-        "family"
+        "elementary"
       ],
       "cats": [
         "festival"
@@ -265,11 +265,11 @@
       "id": 13
     },
     {
-      "title": "弁天百暇堂 vol.18 廻踏乱舞",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "（個人60分）パーソナル　ダンス　♫ 超入門〜経験者まで♫",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/618861",
+      "url": "https://iko-yo.net/events/572829",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -283,35 +283,36 @@
       "id": 14
     },
     {
-      "title": "ミニ門松づくり",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "親子で楽しむ焚火体験（薪割・火起こし・焚火・マシュマロ焼き）（...",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/619601",
+      "url": "https://iko-yo.net/events/618336",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "workshop"
       ],
       "area": "other",
       "desc": "",
       "id": 15
     },
     {
-      "title": "INDRA ALL STARS２",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "年末お餅まつり のし餅作り体験【越谷市】",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/620696",
+      "url": "https://iko-yo.net/events/619507",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
+        "workshop",
         "festival"
       ],
       "area": "other",
@@ -319,47 +320,47 @@
       "id": 16
     },
     {
-      "title": "はじめての宝石学 〜知るともっと好きになる、宝石の世界〜",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "たい焼きを作ろう！みんなでたい焼き作り体験",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/621802",
+      "url": "https://iko-yo.net/events/620526",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "festival"
+        "workshop"
       ],
       "area": "other",
       "desc": "",
       "id": 17
     },
     {
-      "title": "川越水上公園ビッグフリーマーケット（12月）",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "メェ～メェ～だるま絵付け体験",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/605792",
+      "url": "https://iko-yo.net/events/620532",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "nature"
+        "workshop"
       ],
       "area": "other",
       "desc": "",
       "id": 18
     },
     {
-      "title": "キッズアワー　11月・12月のテーマ「冬の星座とプレアデス神話」",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "『エンジョイ個サル』強いシュート、激しい接触禁止！中学生からOK！",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/610795",
+      "url": "https://iko-yo.net/events/578783",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -373,11 +374,11 @@
       "id": 19
     },
     {
-      "title": "光と森のStory最終章「スターライトイルミネーション」",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "【浦和】アフリカツメガエルの解剖",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/611654",
+      "url": "https://iko-yo.net/events/617386",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -391,30 +392,29 @@
       "id": 20
     },
     {
-      "title": "パパ・ママvs子ども 公園ミニ運動会",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "【浦和】イライラ棒をつくろう",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/616120",
+      "url": "https://iko-yo.net/events/617395",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
         "family"
       ],
       "cats": [
-        "nature",
-        "sport"
+        "festival"
       ],
       "area": "other",
       "desc": "",
       "id": 21
     },
     {
-      "title": "第2回 手話の森マルシェ",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "WINTER WONDERLAND in MOOMINVALL...",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://iko-yo.net/events/616765",
+      "url": "https://iko-yo.net/events/620740",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -428,11 +428,11 @@
       "id": 22
     },
     {
-      "title": "気軽に非日常へ！全国の駅前イルミまとめ山形県から宮崎県まで！駅を降りたら広がる光の世界",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
+      "title": "ハレニワの湯　年末イベント",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
       "place": "埼玉県",
-      "url": "https://trip.iko-yo.net/events/6231&utm_medium=referral&utm_campaign=ichioshi",
+      "url": "https://iko-yo.net/events/621964",
       "source": "ikoy",
       "cost": "paid",
       "ages": [
@@ -444,6 +444,24 @@
       "area": "other",
       "desc": "",
       "id": 23
+    },
+    {
+      "title": "『ファーストキックレッスン』初心者向けサッカー教室",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
+      "place": "埼玉県",
+      "url": "https://iko-yo.net/events/590551",
+      "source": "ikoy",
+      "cost": "paid",
+      "ages": [
+        "family"
+      ],
+      "cats": [
+        "sport"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 24
     }
   ]
 }
