@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-31T04:47:42.974689",
+  "updated": "2027-01-01T05:02:39.000499",
   "region": "kanagawa",
-  "count": 17,
+  "count": 15,
   "events": [
     {
-      "title": "第38回金沢区民文化祭",
-      "date": "2026-12-06",
-      "endDate": "2026-12-06",
+      "title": "アニメ カードキャプターさくら TaKaRaBaKo POPUP SHOP",
+      "date": "2027-01-04",
+      "endDate": "2027-01-04",
       "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/kanazawa-kumin-bunkasai-2026/",
+      "url": "https://www.yokohamaevent.info/cardcaptor-sakura-takarabako-popup-yokohama-2026/",
       "source": "yokohama",
       "cost": "paid",
       "ages": [
@@ -23,27 +23,6 @@
       "area": "other",
       "desc": "",
       "id": 1
-    },
-    {
-      "title": "Christmas Market in 横浜赤レンガ倉庫",
-      "date": "2026-12-25",
-      "endDate": "2026-12-25",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/christmas-market-yokohama-akarenga-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 2
     },
     {
       "title": "ベルサイユのばら Sweets Collection",
@@ -64,7 +43,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 3
+      "id": 2
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫『Ice Coming Together』",
@@ -85,49 +64,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 4
-    },
-    {
-      "title": "横浜ナイトフラワーズ2026",
-      "date": "2026-12-12",
-      "endDate": "2026-12-12",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/yokohama-night-flowers-2026-2/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 5
-    },
-    {
-      "title": "アニメ カードキャプターさくら TaKaRaBaKo POPUP SHOP",
-      "date": "2026-12-12",
-      "endDate": "2027-01-04",
-      "place": "神奈川県",
-      "url": "https://www.yokohamaevent.info/cardcaptor-sakura-takarabako-popup-yokohama-2026/",
-      "source": "yokohama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 6
+      "id": 3
     },
     {
       "title": "スイーツパレード ～ストロベリー～",
@@ -148,7 +85,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 7
+      "id": 4
     },
     {
       "title": "ドズル社 POP UP SHOP『Holiday MARKET』",
@@ -169,7 +106,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 8
+      "id": 5
     },
     {
       "title": "酒処 鍋小屋 2027 supported by ダイショー",
@@ -190,7 +127,28 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 9
+      "id": 6
+    },
+    {
+      "title": "横浜ナイトフラワーズ2026",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "place": "神奈川県",
+      "url": "https://www.yokohamaevent.info/yokohama-night-flowers-2026-2/",
+      "source": "yokohama",
+      "cost": "paid",
+      "ages": [
+        "toddler",
+        "preschool",
+        "elementary",
+        "family"
+      ],
+      "cats": [
+        "festival"
+      ],
+      "area": "other",
+      "desc": "",
+      "id": 7
     },
     {
       "title": "パンのフェス2027 in 横浜赤レンガ",
@@ -211,7 +169,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 10
+      "id": 8
     },
     {
       "title": "GREEN×EXPO 2027（２０２７年国際園芸博覧会）",
@@ -232,7 +190,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 11
+      "id": 9
     },
     {
       "title": "GREENROOM FESTIVAL’27",
@@ -253,7 +211,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 12
+      "id": 10
     },
     {
       "title": "没入型VRアドベンチャー『ライフクロニクルズ いのちの起源をめぐる旅』で、45億年前の地球誕生から太古の海、恐竜が支配する時代へとタイムトラベル！",
@@ -271,7 +229,7 @@
       ],
       "area": "other",
       "desc": "圧倒的な没入体験ができることで話題の大型VR体験施設「イマーシブジャーニー 横浜」にて、2026年12月15日（火）から待望の新作『ライフクロニクルズ いのちの起源をめぐる旅』が常設公開！ 子どもたちが大好きな恐竜の世界も体験できるとあって",
-      "id": 13
+      "id": 11
     },
     {
       "title": "アートリンク in 横浜赤レンガ倉庫",
@@ -289,7 +247,7 @@
       ],
       "area": "other",
       "desc": "2026年11月28日（土）～2027年2月14日（日）、横浜赤レンガ倉庫のイベント広場で「アートリンク in 横浜赤レンガ倉庫」を開催！第22回となる今回は「Ice Coming Together」をテーマに、樹脂や布、光を使った幻想的な",
-      "id": 14
+      "id": 12
     },
     {
       "title": "ライフクロニクルズ いのちの起源をめぐる旅（イマーシブジャーニー横浜）",
@@ -307,7 +265,7 @@
       ],
       "area": "other",
       "desc": "35億年におよぶ地球と生命の歴史にVRで没入する「ライフクロニクルズ いのちの起源をめぐる旅」が、2026年12月15日（火）からイマーシブジャーニー横浜で常設公開！",
-      "id": 15
+      "id": 13
     },
     {
       "title": "Winter Wonder Park Yokohama 2026-27（ウィンター・ワンダー・パーク・ヨコハマ 2026-27）",
@@ -325,7 +283,7 @@
       ],
       "area": "other",
       "desc": "2026年12月5日（土）～2027年2月28日（日）、横浜・山下公園で「Winter Wonder Park Yokohama 2026-27」を開催！音楽に包まれた特設スケートリンクや、花々とイルミネーションに彩られた会場を楽しめます。",
-      "id": 16
+      "id": 14
     },
     {
       "title": "えらぶ！ ポケモン イルミネーション 1025",
@@ -343,7 +301,7 @@
       ],
       "area": "other",
       "desc": "2026年11月25日（水）～12月25日（金）、横浜赤レンガ倉庫で「えらぶ！ ポケモン イルミネーション 1025」を開催！15色のプレゼントボックスに描かれた1025匹のポケモンが光り輝くほか、好きなポケモンを選んでツリーと記念撮影でき",
-      "id": 17
+      "id": 15
     }
   ]
 }

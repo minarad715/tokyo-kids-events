@@ -1,71 +1,8 @@
 {
-  "updated": "2026-12-31T04:49:08.618537",
+  "updated": "2027-01-01T05:04:03.851064",
   "region": "chiba",
-  "count": 15,
+  "count": 7,
   "events": [
-    {
-      "title": "ホテルニューオータニ幕張 特製おせち「極み重」",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/hotel-new-otani-makuhari-osechi-2027/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 1
-    },
-    {
-      "title": "Christmas Cake 2026",
-      "date": "2026-12-22",
-      "endDate": "2026-12-22",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/christmas-cake-2026-hotel-new-otani-makuhari/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 2
-    },
-    {
-      "title": "BOTANICA Cafe and Restaurant クリスマスメニュー",
-      "date": "2026-12-25",
-      "endDate": "2026-12-25",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/botanica-christmas-menu-inage-2026/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 3
-    },
     {
       "title": "マクハリイルミ26/27",
       "date": "2027-01-31",
@@ -85,7 +22,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 4
+      "id": 1
     },
     {
       "title": "幕張謎解迷宮(ミステリーラビリンス)",
@@ -106,112 +43,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 5
-    },
-    {
-      "title": "INAWAN Christmas",
-      "date": "2026-12-12",
-      "endDate": "2026-12-13",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/inawan-christmas-inage-2026/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 6
-    },
-    {
-      "title": "BOTANICA LOVE CHRISTMAS",
-      "date": "2026-12-19",
-      "endDate": "2026-12-20",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/botanica-love-christmas-inage-2026/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 7
-    },
-    {
-      "title": "クリスマスビュッフェ",
-      "date": "2026-12-19",
-      "endDate": "2026-12-25",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/hotel-springs-makuhari-christmas-buffet-2026/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 8
-    },
-    {
-      "title": "クリスマスディナー【オーシャンテーブル】",
-      "date": "2026-12-24",
-      "endDate": "2026-12-25",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/ocean-table-christmas-dinner-2026/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 9
-    },
-    {
-      "title": "2026稲毛海浜公園ウインターマラソン",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "place": "千葉県",
-      "url": "https://www.inageseasidepark.com/inage-seaside-park-winter-marathon-2026/",
-      "source": "chiba_park",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "nature"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 10
+      "id": 2
     },
     {
       "title": "ジャパンキャンピングカーショー2027",
@@ -232,7 +64,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 11
+      "id": 3
     },
     {
       "title": "冬のさつまいも博2027",
@@ -253,7 +85,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 12
+      "id": 4
     },
     {
       "title": "ワンダーフェスティバル2027[冬]",
@@ -274,7 +106,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 13
+      "id": 5
     },
     {
       "title": "稲毛海浜公園フリーマーケット",
@@ -295,7 +127,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 14
+      "id": 6
     },
     {
       "title": "ちいかわたちと過ごす特別な冬！「ちいかわクリスマスマーケット」点灯式＆見どころ親子レポート！ ハチワレ推しの息子も大興奮！ 子連れに嬉しい事前チェックポイントも",
@@ -314,7 +146,7 @@
       ],
       "area": "other",
       "desc": "「ちいかわ」の世界観をクリスマスマーケットで楽しめる体験型イベント「ちいかわクリスマスマーケット」が、2026年11月24日（火）〜2026年12月25日（金）まで豊砂公園（イオンモール幕張新都心前）で開催！ 大のちいかわファンの親子（お子",
-      "id": 15
+      "id": 7
     }
   ]
 }

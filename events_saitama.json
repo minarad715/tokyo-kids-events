@@ -1,29 +1,8 @@
 {
-  "updated": "2026-12-31T04:48:25.997308",
+  "updated": "2027-01-01T05:03:21.317339",
   "region": "saitama",
-  "count": 9,
+  "count": 5,
   "events": [
-    {
-      "title": "COCOON CITY Christmas Market 2026",
-      "date": "2026-12-25",
-      "endDate": "2026-12-25",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/cocoon-city-christmas-market-2026/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 1
-    },
     {
       "title": "TSQ presents「MYSTERY GATE」",
       "date": "2027-03-31",
@@ -43,7 +22,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 2
+      "id": 1
     },
     {
       "title": "ある料理人が遺した謎",
@@ -64,70 +43,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 3
-    },
-    {
-      "title": "けやきひろばクリスマスマーケット2026 WHITE SNOW CHRISTMAS",
-      "date": "2026-12-11",
-      "endDate": "2026-12-25",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/keyaki-hiroba-christmas-market-2026/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 4
-    },
-    {
-      "title": "BUZZ GOSPEL 2026 ゴスペルクリスマスコンサート",
-      "date": "2026-12-19",
-      "endDate": "2026-12-20",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/buzz-gospel-christmas-concert-2026/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "concert"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 5
-    },
-    {
-      "title": "JAM HEADS 7th Digital Single“ふゆキュン”リリース記念フリーライブツアー @ けやきひろば",
-      "date": "2026-12-23",
-      "endDate": "2026-12-23",
-      "place": "埼玉県",
-      "url": "https://www.saitama-shintoshin.com/jam-heads-fuyukyun-free-live-2026/",
-      "source": "saitama",
-      "cost": "paid",
-      "ages": [
-        "toddler",
-        "preschool",
-        "elementary",
-        "family"
-      ],
-      "cats": [
-        "festival"
-      ],
-      "area": "other",
-      "desc": "",
-      "id": 6
+      "id": 2
     },
     {
       "title": "タコスカーニバル 2027",
@@ -148,7 +64,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 7
+      "id": 3
     },
     {
       "title": "第22回さいたま新都心大道芸フェスティバル",
@@ -169,7 +85,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 8
+      "id": 4
     },
     {
       "title": "さいたまマラソン",
@@ -190,7 +106,7 @@
       ],
       "area": "other",
       "desc": "",
-      "id": 9
+      "id": 5
     }
   ]
 }
